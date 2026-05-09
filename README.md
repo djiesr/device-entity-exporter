@@ -62,7 +62,9 @@ javascript:(()=>{const m=location.pathname.match(/\/config\/devices\/device\/([^
 
 - Source and issues: [github.com/djiesr/device-entity-exporter](https://github.com/djiesr/device-entity-exporter)
 
----
+
+<img width="1090" height="1009" alt="image" src="https://github.com/user-attachments/assets/d29b4646-1251-4f74-b10d-8d8e81be93e2" />
+
 
 ## Français
 

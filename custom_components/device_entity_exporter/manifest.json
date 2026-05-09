@@ -1,0 +1,11 @@
+{
+  "domain": "device_entity_exporter",
+  "name": "Device Entity Exporter",
+  "version": "1.0.0",
+  "documentation": "https://github.com/djiesr/device-entity-exporter",
+  "issue_tracker": "https://github.com/djiesr/device-entity-exporter/issues",
+  "codeowners": ["@djiesr"],
+  "requirements": [],
+  "dependencies": ["http", "frontend"],
+  "iot_class": "local_polling"
+}
